@@ -1,3 +1,9 @@
+import classroomLabImg from '@/src/assets/images/classroom_lab_1798529341971.jpg';
+import smartClassroomImg from '@/src/assets/images/smart_classroom_1798529341206.jpg';
+import codingWorkshopImg from '@/src/assets/images/coding_workshop_1798529344086.jpg';
+import hardwareSessionImg from '@/src/assets/images/hardware_session_1798529344671.jpg';
+import edtechDashboardImg from '@/src/assets/images/edtech_dashboard_1798529344153.jpg';
+
 export interface ProjectItem {
   id: string;
   title: string;
@@ -58,11 +64,11 @@ export interface GalleryItem {
 
 export const ASSETS = {
   portrait: '/assets/aistudio/WhatsApp_Image_2026-12-29_at_1.09.42_PM_edea8580.jpeg',
-  classroomLab: '/src/assets/images/classroom_lab_1798529341971.jpg',
-  smartClassroom: '/src/assets/images/smart_classroom_1798529341206.jpg',
-  codingWorkshop: '/src/assets/images/coding_workshop_1798529344086.jpg',
-  hardwareSession: '/src/assets/images/hardware_session_1798529344671.jpg',
-  edtechDashboard: '/src/assets/images/edtech_dashboard_1798529344153.jpg',
+  classroomLab: classroomLabImg,
+  smartClassroom: smartClassroomImg,
+  codingWorkshop: codingWorkshopImg,
+  hardwareSession: hardwareSessionImg,
+  edtechDashboard: edtechDashboardImg,
 };
 
 export const PROFILE = {
