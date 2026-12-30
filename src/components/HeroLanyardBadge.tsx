@@ -448,7 +448,7 @@ export function HeroLanyardBadge({ isDark }: { isDark: boolean }) {
                     referrerPolicy="no-referrer"
                     onError={() => setImgError(true)}
                     draggable={false}
-                    className="h-full w-full object-cover object-[50%_22%]"
+                    className="h-full w-full object-cover object-[50%_40%]"
                   />
                 ) : (
                   <div className="flex h-full w-full items-center justify-center bg-secondary text-lg font-semibold text-foreground">

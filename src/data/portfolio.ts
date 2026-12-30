@@ -63,7 +63,7 @@ export interface GalleryItem {
 }
 
 export const ASSETS = {
-  portrait: '/assets/aistudio/WhatsApp_Image_2026-12-29_at_1.09.42_PM_edea8580.jpeg',
+  portrait: '/assets/aistudio/IMG_20261230_095726_176a12e7.png',
   classroomLab: classroomLabImg,
   smartClassroom: smartClassroomImg,
   codingWorkshop: codingWorkshopImg,
